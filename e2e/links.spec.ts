@@ -2,18 +2,20 @@ import { expect, test, type Page } from '@playwright/test';
 
 /** Key entry pages — expand when new public surfaces ship.
  *  Skip flyer.html — gitignored (local print only).
+ *  Skip meetings/ — gitignored leavebehinds (not part of marketing smoke).
  */
 const SEED_PATHS = [
   '/',
   '/about.html',
   '/404.html',
+  '/apps.html',
+  '/free.html',
   '/daycare-software-canada.html',
   '/childcare-software-canada.html',
   '/free-daycare-software.html',
   '/daycare-attendance-software.html',
   '/compare.html',
-  '/meetings/top-tier-nicole-leavebehind.html',
-  '/meetings/top-tier-nicole.html',
+  '/start.html',
 ];
 
 const SKIP_HREF =
@@ -44,17 +46,17 @@ function toPath(href: string, base: string): string | null {
 }
 
 test.describe('Marketing site link smoke', () => {
-  test('primary Start free buttons resolve to start.html', async ({ page }) => {
-    for (const seed of ['/', '/pricing.html', '/compare.html', '/compare-brightwheel.html']) {
+  test('primary Get Admin buttons resolve to the Admin app page', async ({ page }) => {
+    for (const seed of ['/', '/free.html', '/compare.html', '/compare-brightwheel.html']) {
       await page.goto(seed, { waitUntil: 'domcontentloaded' });
       const hrefs = await page.$$eval('a.btn-primary', (nodes) =>
         nodes
-          .filter((n) => /start free/i.test(n.textContent || ''))
+          .filter((n) => /get (the )?admin/i.test(n.textContent || ''))
           .map((n) => n.getAttribute('href') || ''),
       );
-      expect(hrefs.length, `expected Start free CTA on ${seed}`).toBeGreaterThan(0);
+      expect(hrefs.length, `expected Get Admin CTA on ${seed}`).toBeGreaterThan(0);
       for (const href of hrefs) {
-        expect(href, `${seed} Start free → ${href}`).toMatch(/start\.html/);
+        expect(href, `${seed} Get Admin → ${href}`).toMatch(/apps\.html(#admin-app)?/);
       }
     }
   });
@@ -80,6 +82,9 @@ test.describe('Marketing site link smoke', () => {
         if (!path) continue;
         // Vite SPA source — not a published route
         if (path.includes('/src/') && path.endsWith('.tsx')) continue;
+        // Local-only / gitignored surfaces
+        if (path.startsWith('/meetings/')) continue;
+        if (path.endsWith('/flyer.html') || path === '/flyer.html') continue;
         if (checked.has(path)) continue;
         checked.add(path);
 
