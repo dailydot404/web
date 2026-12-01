@@ -1947,11 +1947,12 @@ body.nav-open::before {
 
 .free-start-list {
     list-style: none;
-    margin: 0.5rem auto 0;
+    margin: 0.75rem auto 0;
     padding: 0;
     display: grid;
     gap: 1.35rem;
     counter-reset: free-start;
+    max-width: 28rem;
 }
 
 .free-start-list li {
@@ -1988,6 +1989,7 @@ body.nav-open::before {
     color: var(--dark);
     font-size: 1.05rem;
     line-height: 1.3;
+    grid-column: 2;
 }
 
 .free-start-list p {
@@ -2517,6 +2519,7 @@ body.nav-open::before {
 .footer {
     text-align: center;
     padding: 30px 20px;
+    padding-bottom: calc(30px + 4.5rem);
     background-color: var(--dark);
     color: #a0aec0;
     font-size: 0.9rem;
@@ -3049,15 +3052,16 @@ body.nav-open::before {
     .ask-widget {
         right: 12px;
         bottom: 12px;
-        left: 12px;
+        left: auto;
     }
 
     .ask-launcher {
-        width: 100%;
+        width: auto;
+        max-width: calc(100vw - 24px);
     }
 
     .ask-panel {
-        width: 100%;
+        width: min(380px, calc(100vw - 24px));
         max-height: min(70vh, calc(100vh - 72px));
     }
 }
@@ -3209,14 +3213,18 @@ body.nav-open::before {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.35rem 0.55rem;
-    margin-bottom: 0.35rem;
+    justify-content: center;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 0.5rem;
 }
 
-@media (min-width: 993px) {
-    .hero-home .hero-stores {
-        justify-content: flex-start;
-    }
+.hero-stores-section {
+    margin: 1.25rem auto 0.35rem;
+    justify-content: center;
+}
+
+.final-cta .hero-stores-section {
+    margin-top: 1rem;
 }
 
 .trust-bar {
@@ -3339,14 +3347,6 @@ body.nav-open::before {
 }
 
 @media (max-width: 640px) {
-    .hero-title-full {
-        display: none;
-    }
-
-    .hero-title-short {
-        display: inline;
-    }
-
     .hero-lead {
         display: none;
     }
@@ -3402,6 +3402,144 @@ body.nav-open::before {
 
 .trust-bar a:hover {
     color: var(--secondary);
+}
+
+.start-app-banner {
+    margin: 0.15rem 0 1.5rem;
+    padding: 1rem 1.1rem 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #f7f4ef;
+    text-align: left;
+}
+
+.start-app-banner-title {
+    margin: 0 0 0.3rem;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.25;
+}
+
+.start-app-banner-copy {
+    margin: 0 0 0.85rem;
+    font-size: 0.92rem;
+    color: var(--gray);
+    line-height: 1.45;
+}
+
+.start-app-banner .hero-stores {
+    margin: 0;
+    justify-content: flex-start;
+    gap: 0.5rem 0.65rem;
+}
+
+.local-callout {
+    margin: 1.5rem auto 0;
+    max-width: 28rem;
+    padding: 1.15rem 1.25rem 1.2rem;
+    text-align: center;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #f7f4ef;
+}
+
+.local-callout-title {
+    margin: 0 0 0.35rem;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.3;
+}
+
+.local-callout-org {
+    margin: 0 0 0.55rem;
+    font-size: 0.95rem;
+    color: var(--gray);
+    font-weight: 600;
+}
+
+.local-callout-phone {
+    margin: 0;
+}
+
+.local-callout-phone a {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--secondary);
+    text-decoration: none;
+    letter-spacing: 0.01em;
+}
+
+.local-callout-phone a:hover {
+    text-decoration: underline;
+}
+
+.social-proof-band {
+    margin: 0;
+    padding: 1.85rem 20px 2.1rem;
+    background: #f7f4ef;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 88px;
+}
+
+.social-proof-inner {
+    max-width: 42rem;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.social-proof-eyebrow {
+    margin: 0 0 0.85rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--secondary);
+}
+
+.customer-quote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.customer-quote-featured blockquote {
+    margin: 0 0 1rem;
+    padding: 0 0 0 1.1rem;
+    border-left: 3px solid var(--secondary);
+}
+
+.customer-quote blockquote p {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--ink);
+}
+
+.customer-quote figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding-left: 1.1rem;
+}
+
+.customer-quote-name {
+    font-weight: 800;
+    color: var(--ink);
+    font-size: 1rem;
+}
+
+.customer-quote-org {
+    color: var(--gray);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    font-weight: 600;
 }
 
 .data-trust-strip {
@@ -3839,6 +3977,12 @@ body[data-page="home"] .faq-compact .faq-list {
     gap: 0.75rem;
 }
 
+.signup-teaser-links {
+    margin: 0;
+    align-self: center;
+    text-align: right;
+}
+
 .apps-page {
     display: grid;
     gap: 1.25rem;
@@ -3975,6 +4119,10 @@ body[data-page="home"] .faq-compact .faq-list {
     .signup-teaser-actions .btn {
         flex: 1 1 auto;
         text-align: center;
+    }
+
+    .signup-teaser-links {
+        text-align: left;
     }
 }
 
@@ -4243,6 +4391,13 @@ body[data-page="home"] .faq-compact .faq-list {
     color: var(--primary);
 }
 
+/* Sticky nav already shows the mark — drop duplicate on small screens */
+@media (max-width: 640px) {
+    header.hero-home .hero-content > .hero-brand {
+        display: none;
+    }
+}
+
 .hero-home .hero-content h1 {
     font-family: var(--font-display);
     font-weight: 650;
@@ -4272,12 +4427,40 @@ body[data-page="home"] .faq-compact .faq-list {
     display: none;
 }
 
+/* Mobile short title must win over the base hide rule above */
+@media (max-width: 640px) {
+    .hero-title-full {
+        display: none;
+    }
+
+    .hero-title-short {
+        display: inline;
+    }
+}
+
 .hero-cta-row {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 0.75rem 1rem;
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.85rem;
+}
+
+@media (max-width: 576px) {
+    .hero-cta-row .btn {
+        width: 100%;
+        max-width: 20rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-cta-row {
+        align-items: stretch;
+        width: 100%;
+        max-width: 20rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
 
 .hero-cta-row-center {

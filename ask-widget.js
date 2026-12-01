@@ -8,7 +8,7 @@
     var FAQ = [
         {
             q: 'How do I start free?',
-            a: 'Create your Free centre at dailydotkids.ca/start.html — no credit card. Then install DailyDotKids Admin and log in with the same email. Invite teachers and parents with codes.',
+            a: 'Download DailyDotKids Admin from the App Store or Google Play (dailydotkids.ca/apps.html), then create your Free centre in the app — no credit card. Invite teachers and parents with codes.',
         },
         {
             q: 'What is on Free?',
@@ -16,7 +16,7 @@
         },
         {
             q: 'Do I need a sales call?',
-            a: 'No. Create your centre at Start free, then install Admin. Message us here if you want setup help.',
+            a: 'No. Download DailyDotKids Admin and create your centre in the app — no credit card.',
         },
         {
             q: 'Where is data stored?',

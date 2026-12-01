@@ -45,6 +45,8 @@ Infra-only excludes (no UI path required): `apiService`, `authSession`, `firebas
 - Login / refresh / session epoch / forced-logout rules  
 - Admin web pairing  
 - Student / teacher / parent roster + invite signup  
+- Parent/Teacher signup-before-invite → waiting → accept on next open  
+- Admin create-centre self-serve (no invite-code login)  
 - Soft vs force app update (`/api/public/app-version` + client prompt)  
 - uiPreferences on login + GET/PUT  
 - Main tabs + More destinations (incl. Profile)
@@ -86,8 +88,11 @@ SKIP_MAESTRO=1 ./scripts/run-ui-tests.sh
 # Existing accounts only (demo logins + full mobile path suites)
 ACCOUNT_MODE=existing ./scripts/run-ui-tests.sh
 
-# New accounts only (seed invites → API signup + Maestro signup UIs)
+# New accounts only (seed invites → create-centre + Parent/Teacher invite+waiting signup)
 ACCOUNT_MODE=new ./scripts/run-ui-tests.sh
+
+# Auth-only Maestro (shared sim): Admin create-centre + Parent/Teacher invite+waiting
+FLOW=auth PLATFORMS=ios ./scripts/maestro-sequential.sh
 
 # Pick suites
 SUITES=api,web,invoice ACCOUNT_MODE=all SKIP_MAESTRO=1 ./scripts/run-ui-tests.sh
@@ -137,6 +142,7 @@ Rules:
 | **Orchestrator** | bash | `dailydot_backend/scripts/run-ui-tests.sh` | Local |
 | **Marketing site** (`web`) | Static link scan + Playwright crawl | `python3 scripts/check-links.py` · `npm run test:e2e` | `.github/workflows/ui-smoke.yml` |
 | **Admin web** | Playwright pairing → tabs + More destinations + CRUD | `npm run test:e2e:web` / `npm run test:e2e:web:crud` | Local (needs demo backend) |
+| **Admin create-centre** | Maestro `admin-signup-free` (mobile). Web: pairing-only unauth — no free signup (intentional) | `npm run smoke:local:auth` + Playwright pairing-smoke unauth assert | Local |
 | **Admin mobile** | Maestro | `npm run smoke:local` / `npm run smoke:local:crud` / signup: `admin-signup-invite.yaml`, `admin-signup-free.yaml`, `admin-freemium-lifecycle.yaml` | Simulator |
 | **Parent** | Maestro | `npm run smoke:local` / `npm run smoke:local:crud` / signup: `parent-signup.yaml` | Simulator |
 | **Teacher** | Maestro | `npm run smoke:local` / `npm run smoke:local:crud` / signup: `teacher-signup.yaml` | Simulator |
