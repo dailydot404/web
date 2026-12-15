@@ -15,44 +15,21 @@ Copy-paste text for production listings. Keep in sync with [pricing.html](./pric
 
 ## What's New (next release — all 3 apps)
 
-Versions: Admin **1.0.19** · Teacher **1.0.20** · Parent **1.0.16** · Backend **1.1.8**  
-Deployer: new trains (prior marketing/versionCodes already on store/EAS). Admin web Free already published.
+Versions: Admin **1.0.21** · Teacher **1.0.23** · Parent **1.0.18** · Backend **1.1.33**  
+Teacher train only this cycle (Admin/Parent unchanged).
 
-**Shared (Play + App Store — all three)**
+**Teacher (Play + App Store)**
 ```
-Privacy on dailydotkids.ca, and full Free for centres on Admin.
+Log activities without clocking in first.
 
-• Admin Free includes unlimited kids and compliance tools
-• Privacy policy opens on dailydotkids.ca
-• Clearer Plan copy in Admin
-• Stability improvements
-```
-
-**Admin**
-```
-Full Free for your centre, plus a clearer Plan screen.
-
-• Unlimited kids and compliance tools on Free
-• Clearer Plan and billing copy
-• Floating tab bar polish on tools
-• Stability improvements
+• Record meals, naps, needs, and photos without a time clock
+• Generate daily reports when signed in
+• Shared tablets still use PIN sign-in
+• Clock in/out stays available when your centre uses timesheets
 ```
 
-**Teacher**
-```
-Privacy policy now opens on dailydotkids.ca.
-
-• Updated privacy link
-• Stability improvements
-```
-
-**Parent**
-```
-Privacy policy now opens on dailydotkids.ca.
-
-• Updated privacy link
-• Stability improvements
-```
+**Admin / Parent**
+No new store build this cycle — keep prior What’s New on those listings unless submitting again.
 
 ---
 
