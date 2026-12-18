@@ -15,21 +15,32 @@ Copy-paste text for production listings. Keep in sync with [pricing.html](./pric
 
 ## What's New (next release — all 3 apps)
 
-Versions: Admin **1.0.21** · Teacher **1.0.23** · Parent **1.0.18** · Backend **1.1.33**  
-Teacher train only this cycle (Admin/Parent unchanged).
+Versions: Admin **1.0.22** · Teacher **1.0.24** · Parent **1.0.19** · Backend **1.1.37**  
+Feedback train for all three apps.
 
-**Teacher (Play + App Store)**
+**Shared (Play + App Store)**
 ```
-Log activities without clocking in first.
+Send feedback from the top of the app.
 
-• Record meals, naps, needs, and photos without a time clock
-• Generate daily reports when signed in
-• Shared tablets still use PIN sign-in
-• Clock in/out stays available when your centre uses timesheets
+• Tap the speech bubble and pick what the note is about
+• Choose one or more areas, then add a short note
+• We aim to reply within 24 hours
 ```
 
-**Admin / Parent**
-No new store build this cycle — keep prior What’s New on those listings unless submitting again.
+**Admin extra**
+```
+• Header icons stay clear on phone and tablet
+```
+
+**Teacher extra**
+```
+• Feedback stays on screen with a tighter header
+```
+
+**Parent extra**
+```
+• Header icons stay clear, including the password eye
+```
 
 ---
 
