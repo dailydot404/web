@@ -3,6 +3,9 @@ Allow: /
 Disallow: /admin/
 Disallow: /legal-drafts/
 Disallow: /store-listings.md
+Disallow: /store-listings-admin.md
+Disallow: /store-listings-teacher.md
+Disallow: /store-listings-parent.md
 Disallow: /ADMIN-WEB.md
 
 Sitemap: https://dailydotkids.ca/sitemap.xml

@@ -9,6 +9,7 @@
 - Free plan: full platform free in the Admin app — unlimited capacity + compliance tools, no credit card
 - Parent communication on Free: activity feed, bulletins, and teacher-to-parent messages; unlimited parent accounts
 - Apps, website, and support are English today
+- Classroom logging and daily reports do not require teacher clock-in first; clock-in remains available for timesheets
 - Compliance tools are included on Free; centres still collect tuition themselves
 - Does NOT process parent tuition payments (centres collect Interac/other themselves; apps track invoices)
 - Does NOT certify regulatory compliance or replace a facility licence

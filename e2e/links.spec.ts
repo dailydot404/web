@@ -134,6 +134,7 @@ test.describe('Marketing site link smoke', () => {
       '/signup.html',
       '/free-daycare-software.html',
       '/terms.html',
+      '/compliance.html',
     ];
     for (const path of pages) {
       await page.goto(path, { waitUntil: 'domcontentloaded' });
@@ -146,6 +147,17 @@ test.describe('Marketing site link smoke', () => {
       expect(body, `${path} still caps Free parent accounts`).not.toMatch(/up to 16 parent/i);
       expect(body, `${path} still uses leftover See limits`).not.toMatch(/See limits/i);
       expect(body, `${path} still implies a second plan`).not.toMatch(/Free \(everyone\)/i);
+      expect(body, `${path} still requires clock-in before logging`).not.toMatch(
+        /clock in(?: and out)? before logging/i,
+      );
     }
+  });
+
+  test('product clock-in copy matches Teacher logging without a time clock', async ({ page }) => {
+    await page.goto('/product.html', { waitUntil: 'domcontentloaded' });
+    await page.getByRole('button', { name: 'Clock in / out' }).click();
+    const detail = page.locator('#teachers [data-feature-detail]:not([hidden])');
+    await expect(detail).toContainText(/does not require clock-in first/i);
+    await expect(detail).not.toContainText(/clock in before logging/i);
   });
 });
