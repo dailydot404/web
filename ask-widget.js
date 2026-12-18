@@ -8,7 +8,7 @@
     var FAQ = [
         {
             q: 'How do I start free?',
-            a: 'Download DailyDotKids Admin from the App Store or Google Play (dailydotkids.ca/apps.html), then create your Free centre in the app — no credit card. Invite teachers and parents with codes.',
+            a: 'Download DailyDotKids Admin from the App Store or Google Play (dailydotkids.ca/apps.html), then create your Free centre in the app — no credit card. Invite teachers and parents by email.',
         },
         {
             q: 'What is on Free?',
@@ -21,6 +21,14 @@
         {
             q: 'Where is data stored?',
             a: 'Production centre data is stored in Canada (Google Cloud Montréal). Built by Anthor Canada corp in Langley, BC.',
+        },
+        {
+            q: 'Do you take parent payments?',
+            a: 'No. Parents pay your centre directly. The apps track invoices and payment status — we are not a payment processor.',
+        },
+        {
+            q: 'Who is it for?',
+            a: 'Licensed daycare and childcare programs of any size, including family/home child care and licensed before-and-after school programs.',
         },
     ];
 

@@ -5809,3 +5809,34 @@ body.start-page {
 }
 
 .muted-note { font-size: 0.85em; color: var(--gray); font-weight: 500; }
+
+.demo-video-section {
+    padding: 2.5rem 0 1rem;
+}
+
+.demo-video {
+    margin: 0 auto 1.5rem;
+    max-width: 22rem;
+    text-align: center;
+}
+
+.demo-video video {
+    width: 100%;
+    height: auto;
+    border-radius: 1.25rem;
+    background: #1a2332;
+    box-shadow: var(--shadow-soft);
+}
+
+.demo-video figcaption {
+    margin-top: 0.75rem;
+    color: var(--gray);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+@media (max-width: 640px) {
+    .demo-video {
+        margin-bottom: 4.75rem;
+    }
+}

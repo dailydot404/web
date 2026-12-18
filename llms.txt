@@ -5,8 +5,11 @@
 
 ## Product
 - Three apps: Admin (owners/directors), Teacher (educators), Parent (families)
-- Free plan: full platform free via Start free — unlimited capacity + compliance tools, no credit card
-- No separate Paid gate for core compliance tools; centres still collect tuition themselves
+- Admin web for directors on a computer: https://dailydotkids.ca/admin/
+- Free plan: full platform free in the Admin app — unlimited capacity + compliance tools, no credit card
+- Parent communication on Free: activity feed, bulletins, and teacher-to-parent messages; unlimited parent accounts
+- Apps, website, and support are English today
+- Compliance tools are included on Free; centres still collect tuition themselves
 - Does NOT process parent tuition payments (centres collect Interac/other themselves; apps track invoices)
 - Does NOT certify regulatory compliance or replace a facility licence
 
@@ -24,7 +27,8 @@
 - Free daycare software: https://dailydotkids.ca/free-daycare-software.html
 - Daycare attendance software: https://dailydotkids.ca/daycare-attendance-software.html
 - How to switch to daycare software: https://dailydotkids.ca/how-to-switch-daycare-software.html
-- Start free: https://dailydotkids.ca/start.html
+- Apps (start here): https://dailydotkids.ca/apps.html
+- Optional browser signup: https://dailydotkids.ca/start.html
 - USA: https://dailydotkids.ca/daycare-software-usa.html
 - Ontario: https://dailydotkids.ca/daycare-software-ontario.html
 - British Columbia: https://dailydotkids.ca/daycare-software-british-columbia.html

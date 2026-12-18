@@ -10,6 +10,7 @@ const SEED_PATHS = [
   '/404.html',
   '/apps.html',
   '/free.html',
+  '/parent-communication-app.html',
   '/daycare-software-canada.html',
   '/childcare-software-canada.html',
   '/free-daycare-software.html',
@@ -46,6 +47,18 @@ function toPath(href: string, base: string): string | null {
 }
 
 test.describe('Marketing site link smoke', () => {
+  test('homepage offers Admin store downloads before the Get Admin hop', async ({ page }) => {
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    const heroStores = page.locator('.hero-stage .hero-stores a.store-badge');
+    await expect(heroStores).toHaveCount(2);
+    await expect(heroStores.nth(0)).toHaveAttribute('href', /apps\.apple\.com\/.*dailydotkids-admin/);
+    await expect(heroStores.nth(1)).toHaveAttribute('href', /play\.google\.com\/store\/apps\/details\?id=com\.anthor\.dailydot\.admin/);
+    const firstStore = await heroStores.first().evaluate((el) => el.getBoundingClientRect().top);
+    const getAdmin = page.locator('.hero-stage a.btn-primary.hero-start-btn');
+    const getAdminTop = await getAdmin.evaluate((el) => el.getBoundingClientRect().top);
+    expect(firstStore, 'store badges should sit above Get Admin on the homepage').toBeLessThan(getAdminTop);
+  });
+
   test('primary Get Admin buttons resolve to the Admin app page', async ({ page }) => {
     for (const seed of ['/', '/free.html', '/compare.html', '/compare-brightwheel.html']) {
       await page.goto(seed, { waitUntil: 'domcontentloaded' });
@@ -96,5 +109,43 @@ test.describe('Marketing site link smoke', () => {
     }
 
     expect(broken, broken.join('\n')).toEqual([]);
+  });
+
+  test('homepage links Admin web and plays the parent-day demo', async ({ page }) => {
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    await expect(page.locator('a[href="admin/"]').first()).toBeVisible();
+    const video = page.locator('#demo video');
+    await expect(video).toBeVisible();
+    await expect(video.locator('source')).toHaveAttribute('src', 'videos/parent-sees-the-day.mp4');
+  });
+
+  test('trust copy: Free licensing and email invites, not Paid gates or invite codes', async ({ page }) => {
+    const pages = [
+      '/',
+      '/apps.html',
+      '/faq.html',
+      '/product.html',
+      '/free.html',
+      '/parent-communication-app.html',
+      '/daycare-software-canada.html',
+      '/daycare-software-british-columbia.html',
+      '/daycare-software-quebec.html',
+      '/licensing-visit-prep.html',
+      '/signup.html',
+      '/free-daycare-software.html',
+      '/terms.html',
+    ];
+    for (const path of pages) {
+      await page.goto(path, { waitUntil: 'domcontentloaded' });
+      const body = await page.locator('body').innerText();
+      expect(body, `${path} still markets Paid licensing`).not.toMatch(/Paid-plan licensing|On Paid/i);
+      expect(body, `${path} still markets invitation codes`).not.toMatch(/invitation code|secure codes|join with a code/i);
+      expect(body, `${path} still markets Paid capacity`).not.toMatch(/Paid capacity/i);
+      expect(body, `${path} still uses leftover capacity CTA`).not.toMatch(/capacity is clear upfront/i);
+      expect(body, `${path} still implies billing after a pilot`).not.toMatch(/before billing starts/i);
+      expect(body, `${path} still caps Free parent accounts`).not.toMatch(/up to 16 parent/i);
+      expect(body, `${path} still uses leftover See limits`).not.toMatch(/See limits/i);
+      expect(body, `${path} still implies a second plan`).not.toMatch(/Free \(everyone\)/i);
+    }
   });
 });

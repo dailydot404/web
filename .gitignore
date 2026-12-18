@@ -8,6 +8,9 @@ DailyDotKids flyer*.pdf
 # Sales / meeting leavebehinds — local only (not admin web / Pages)
 meetings/
 
+# Internal Maestro capture — not a marketing asset
+videos/admin-highlight.mp4
+
 # UI e2e
 node_modules/
 playwright-report/

@@ -1,6 +1,6 @@
 # App Store & Google Play listings
 
-Copy-paste text for production listings. Keep in sync with [pricing.html](./pricing.html).
+Copy-paste text for production listings. Keep in sync with [free.html](./free.html).
 
 **Shared URLs (all apps)**
 
@@ -9,7 +9,7 @@ Copy-paste text for production listings. Keep in sync with [pricing.html](./pric
 | Privacy Policy | `https://dailydotkids.ca/privacy.html` |
 | Support URL | `https://dailydotkids.ca/` |
 | Support email | `hello@dailydotkids.ca` |
-| Marketing URL | `https://dailydotkids.ca/pricing.html` |
+| Marketing URL | `https://dailydotkids.ca/free.html` |
 
 ---
 
@@ -57,13 +57,13 @@ Free daycare management
 **Promotional Text** (≤170 chars)
 
 ```
-Start on Free in the Admin app — no credit card. Run your centre, invite teachers and parents, and upgrade when you need unlimited capacity or compliance tools.
+Start on Free in the Admin app — no credit card. Run your centre, invite teachers and parents by email. Full platform included.
 ```
 
 **Keywords** (≤100 chars)
 
 ```
-daycare,childcare,ECE,preschool,admin,freemium,attendance,billing,compliance,Canada,USA,licensed
+daycare,childcare,ECE,preschool,admin,free,attendance,billing,compliance,Canada,USA,licensed
 ```
 
 **Description**
@@ -74,7 +74,7 @@ DailyDotKids Admin is the control centre for licensed childcare centres in Canad
 START ON FREE
 • Tap Start on Free, enter your centre details, and log in with your email and password
 • Set up your first location and class the same day
-• Invite teachers and parents with invitation codes
+• Invite teachers and parents by email
 • $0 forever on Free — no expiry
 
 FREE PLAN INCLUDES (FULL PLATFORM)
@@ -88,8 +88,9 @@ FREE PLAN INCLUDES (FULL PLATFORM)
 • Policy library with staff acknowledgments
 • Licensing visit checklists and export
 • Push notifications for classroom updates
+• Parent messages from teachers, with read status in Admin
 • Licensing visit export packs
-• Priority support and onboarding
+• Optional guided setup — email hello@dailydotkids.ca
 
 PILOT PROGRAM
 Want a structured evaluation with onboarding support? Email hello@dailydotkids.ca or visit dailydotkids.ca/signup.html.
@@ -97,7 +98,7 @@ Want a structured evaluation with onboarding support? Email hello@dailydotkids.c
 BUILT FOR CANADA AND THE USA
 DailyDotKids is software for licensed child care centres in Canada and the United States. Production centre data is stored in Canada for now. We help you keep records and communicate with families — we do not certify your licence or take parent payments.
 
-Compare plans: dailydotkids.ca/pricing.html
+What’s free: dailydotkids.ca/free.html
 Privacy: dailydotkids.ca/privacy.html
 Support: hello@dailydotkids.ca
 
@@ -109,7 +110,7 @@ Operated by Anthor Canada Corp.
 **Short description** (≤80 chars)
 
 ```
-Start on Free. Run your daycare — invite staff, log the day, upgrade when you grow.
+Start on Free. Run your daycare — invite staff by email and log the day.
 ```
 
 **Full description:** use the App Store description above.
@@ -144,12 +145,13 @@ teacher,ECE,daycare,childcare,preschool,attendance,classroom,dailyreport,Canada,
 DailyDotKids Teacher is the classroom app for educators at licensed childcare centres in Canada and the USA.
 
 YOUR CENTRE INVITES YOU
-Download the app, then sign in with the invitation code from your centre owner or admin. If your centre is new to DailyDotKids, the owner can start on our Free plan in the Admin app — no credit card required.
+Download the app, then sign in with the email invite from your centre owner or admin. If your centre is new to DailyDotKids, the owner can start on our Free plan in the Admin app — no credit card required.
 
 LOG THE DAY
 • Check children in and out
 • Record meals, naps, activities, photos, and notes
 • Send daily reports to families
+• Send a note or request to a parent
 • Post bulletins for parents
 • Clock in and out for your shift
 
@@ -193,13 +195,13 @@ See your child's day at daycare
 **Promotional Text**
 
 ```
-Get photos, daily reports, and centre bulletins on your phone. Your childcare centre invites you from the Admin app — download and sign in with your invitation code.
+Get photos, daily reports, teacher messages, and centre bulletins on your phone. Your childcare centre invites you from the Admin app — download, sign up with that email, and accept the invite.
 ```
 
 **Keywords**
 
 ```
-parent,daycare,childcare,preschool,dailyreport,photos,bulletin,Canada,USA,family,updates
+parent,daycare,childcare,preschool,dailyreport,photos,messages,bulletin,Canada,USA,family
 ```
 
 **Description**
@@ -208,22 +210,23 @@ parent,daycare,childcare,preschool,dailyreport,photos,bulletin,Canada,USA,family
 DailyDotKids Parent keeps families connected to licensed childcare centres in Canada and the USA.
 
 YOUR CENTRE INVITES YOU
-Your daycare owner or admin sends an invitation code. Download the app, sign in, and see your child's day — no separate website signup required.
+Your daycare owner or admin sends an email invite. Download the app, sign up with that email, and see your child's day — no separate website signup required.
 
 STAY IN THE LOOP
 • Photos and activity updates from the classroom
 • Daily reports (meals, naps, notes)
 • Centre bulletins and announcements
+• Notes and requests from teachers
 • Push notifications when something new is posted
 
-BILLING (PAID CENTRES)
-If your centre uses DailyDotKids Paid, you may see tuition invoices in the app. Parents pay the centre directly — DailyDotKids does not process payments.
+BILLING
+If your centre tracks tuition in DailyDotKids, you may see invoices in the app. Parents pay the centre directly — DailyDotKids does not process payments.
 
 PRIVACY FIRST
-Activity feeds and daily reports stay in the app. Email is used for invitations and account codes only.
+Activity feeds and daily reports stay in the app. Email is used for invitations only.
 
 ABOUT DAILYDOTKIDS
-DailyDotKids is a suite of apps for licensed childcare centres: Admin (owners), Teacher (educators), and Parent (families). Centres can start on a Free plan or upgrade to Paid. Learn more at dailydotkids.ca.
+DailyDotKids is a suite of apps for licensed childcare centres: Admin (owners), Teacher (educators), and Parent (families). Centres start on Free — full platform, no credit card. Learn more at dailydotkids.ca.
 
 Operated by Anthor Canada Corp.
 
@@ -236,7 +239,7 @@ Support: hello@dailydotkids.ca
 **Short description**
 
 ```
-Photos, daily reports, and bulletins from your child's licensed childcare centre.
+Photos, daily reports, messages, and bulletins from your child's centre.
 ```
 
 **Full description:** use the App Store description above.
@@ -254,5 +257,8 @@ Photos, daily reports, and bulletins from your child's licensed childcare centre
 ### App Store Connect (each app)
 
 - [ ] App Privacy nutrition labels reviewed
-- [ ] Review Notes include freemium + free pilot Apple review accounts
+- [ ] Review Notes include Free plan + free pilot Apple review accounts
+- [ ] Paste the copy above into App Store Connect and Play Console (this file does not submit listings)
+- [ ] Support email hello@dailydotkids.ca and website https://dailydotkids.ca/ on every listing
+- [ ] Remove invitation-code / github.io leftovers from live Admin, Teacher, and Parent listings
 - [ ] Seller name: Anthor Canada Corp (after Individual → Organization conversion)
